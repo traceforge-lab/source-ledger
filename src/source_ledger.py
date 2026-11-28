@@ -232,7 +232,18 @@ def table(ledger_path):
     return "\n".join(rows) + "\n"
 
 
+def utf8_stdout():
+    """JSON output keeps non-ASCII text; make sure a Windows console can print it."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure") and (stream.encoding or "").lower() != "utf-8":
+            try:
+                stream.reconfigure(encoding="utf-8")
+            except (ValueError, OSError):
+                pass
+
+
 def main(argv=None):
+    utf8_stdout()
     parser = argparse.ArgumentParser(prog="source-ledger", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     add_parser = commands.add_parser("add", help="record a claim and the excerpt that supports it")
