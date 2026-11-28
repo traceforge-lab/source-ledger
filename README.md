@@ -4,6 +4,35 @@ When a report is updated it is easy to shift a citation, lose the original page,
 
 It reads PDFs with selectable text (through pypdf) and plain-text or Markdown sources. Everything stays local.
 
+## Results on the example
+
+![After the source PDF was replaced: a hash check flags all 4 claims; SourceLedger finds 1 intact, 1 moved page, 1 reworded, 1 removed, plus 1 marker without evidence](docs/review.svg)
+
+A file hash only says that the PDF changed. SourceLedger re-finds every excerpt: one claim needs nothing, one needs a new page number, and two need a person to re-read them, because 18% became 21% and a sentence on night-time collisions was removed. It also flags a claim in the report that never had evidence.
+
+| Claim | Status after the 2026 edition | Action |
+| --- | --- | --- |
+| short-commutes | excerpt intact on page 1 | none |
+| lanes-collisions | moved, page 2 → 3 | update page |
+| trips-growth | reworded (similarity 0.97) | re-read: 18% → 21% |
+| night-collisions | missing | find a new source or withdraw |
+| lighting | marker without evidence | cite or remove |
+
+## How it works
+
+```mermaid
+flowchart LR
+    W[Writing: claim + verbatim excerpt] --> A[source-ledger add<br/>finds the page, stores sha256]
+    A --> L[(evidence.json)]
+    A --> Mk[marker in report.md<br/>&#91;ev:id&#93;]
+    U[Source updated] --> C[source-ledger check]
+    L --> C
+    C --> H{hash same?}
+    H -- yes --> OK[ok]
+    H -- no --> F[re-find excerpt:<br/>exact → intact or moved<br/>fuzzy ≥ 0.8 → altered<br/>else → missing]
+    Mk --> C
+```
+
 ## Install
 
 Use Python 3.10 or newer.
@@ -88,6 +117,6 @@ Scanned PDFs without a text layer cannot be matched; run OCR first.
 
 ## Contribute
 
-Run `python -m unittest discover -s tests -v`. `python examples/make_sources.py` rebuilds the example PDFs. Use `claude plugin validate .` to check the marketplace metadata.
+`python docs/make_charts.py` reruns the example and rebuilds the figure in `docs/`. Run `python -m unittest discover -s tests -v`. `python examples/make_sources.py` rebuilds the example PDFs. Use `claude plugin validate .` to check the marketplace metadata.
 
 MIT licensed.

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" role="img" aria-labelledby="t d">
+<title id="t">Claims to review after the survey PDF was replaced by its 2026 edition</title><desc id="d">Hash check alone: 4 all flagged, no detail; Excerpt still on its page: 1 ✓ nothing to do; Excerpt moved page: 1 update the page number; Excerpt reworded: 1 ✗ re-read: 18% became 21%; Excerpt removed: 1 ✗ claim lost its support; Marker without evidence: 1 ✗ claim never had a source</desc>
+
+<style>
+  .surface { fill: #ffffff; }
+  .ink { fill: #191919; }
+  .ink2 { fill: #666666; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  .s1 { fill: #257de0; stroke: #257de0; }
+  .s2 { fill: #f47230; stroke: #f47230; }
+  .good { fill: #0aac23; }
+  .bad { fill: #dc3c3d; }
+  .warn { fill: #fbb315; }
+  .muted { fill: #c2c2c2; }
+  .cell { fill: #f4f4f4; }
+  .ring { stroke: #ffffff; }
+  .on-fill { fill: #ffffff; }
+  .on-warn { fill: #0b0b0b; }
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; }
+    .ink { fill: #efefef; }
+    .ink2 { fill: #9c9c9c; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+    .s1 { fill: #338ced; stroke: #338ced; }
+    .s2 { fill: #e76624; stroke: #e76624; }
+    .muted { fill: #474747; }
+    .cell { fill: #262626; }
+    .ring { stroke: #191919; }
+  }
+</style>
+<rect class="surface" width="760" height="392" rx="8"/>
+<text x="24.0" y="34.0" class="ink" font-size="17" text-anchor="start" font-weight="600">Claims to review after the survey PDF was replaced by its 2026 edition</text>
+<text x="24.0" y="56.0" class="ink2" font-size="13" text-anchor="start" font-weight="400">A file hash only says the source changed. SourceLedger re-finds each excerpt and sorts the claims.</text>
+<line class="grid" x1="230.0" x2="230.0" y1="76" y2="324"/>
+<text x="230.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">0</text>
+<line class="grid" x1="306.0" x2="306.0" y1="76" y2="324"/>
+<text x="306.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">1</text>
+<line class="grid" x1="382.0" x2="382.0" y1="76" y2="324"/>
+<text x="382.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">2</text>
+<line class="grid" x1="458.0" x2="458.0" y1="76" y2="324"/>
+<text x="458.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">3</text>
+<line class="grid" x1="534.0" x2="534.0" y1="76" y2="324"/>
+<text x="534.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">4</text>
+<line class="grid" x1="610.0" x2="610.0" y1="76" y2="324"/>
+<text x="610.0" y="342.0" class="ink2" font-size="11" text-anchor="middle" font-weight="400">5</text>
+<text x="218.0" y="98.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Hash check alone</text>
+<path class="warn" d="M230.0,84.0 h300.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-300.0 z"/>
+<text x="542.0" y="98.0" class="ink" font-size="13" text-anchor="start" font-weight="600">4</text>
+<text x="557.0" y="98.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">all flagged, no detail</text>
+<text x="218.0" y="138.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Excerpt still on its page</text>
+<path class="good" d="M230.0,124.0 h72.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-72.0 z"/>
+<text x="314.0" y="138.0" class="ink" font-size="13" text-anchor="start" font-weight="600">1</text>
+<text x="329.0" y="138.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">✓ nothing to do</text>
+<text x="218.0" y="178.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Excerpt moved page</text>
+<path class="s1" d="M230.0,164.0 h72.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-72.0 z"/>
+<text x="314.0" y="178.0" class="ink" font-size="13" text-anchor="start" font-weight="600">1</text>
+<text x="329.0" y="178.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">update the page number</text>
+<text x="218.0" y="218.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Excerpt reworded</text>
+<path class="bad" d="M230.0,204.0 h72.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-72.0 z"/>
+<text x="314.0" y="218.0" class="ink" font-size="13" text-anchor="start" font-weight="600">1</text>
+<text x="329.0" y="218.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">✗ re-read: 18% became 21%</text>
+<text x="218.0" y="258.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Excerpt removed</text>
+<path class="bad" d="M230.0,244.0 h72.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-72.0 z"/>
+<text x="314.0" y="258.0" class="ink" font-size="13" text-anchor="start" font-weight="600">1</text>
+<text x="329.0" y="258.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">✗ claim lost its support</text>
+<text x="218.0" y="298.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Marker without evidence</text>
+<path class="bad" d="M230.0,284.0 h72.0 a4,4 0 0 1 4,4 v10.0 a4,4 0 0 1 -4,4 h-72.0 z"/>
+<text x="314.0" y="298.0" class="ink" font-size="13" text-anchor="start" font-weight="600">1</text>
+<text x="329.0" y="298.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">✗ claim never had a source</text>
+<line class="axis" x1="230" x2="230" y1="76" y2="324"/>
+<text x="24.0" y="376.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">Report with 4 cited claims and one uncited marker. Bars count claims.</text>
+</svg>
