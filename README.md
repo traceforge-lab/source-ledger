@@ -1,4 +1,15 @@
-# SourceLedger
+<!-- traceforge:header:start -->
+<p align="center"><img src=".github/assets/banner.svg" alt="SourceLedger: Keeps each claim tied to its source file, page and excerpt, and lists the claims to review when a source changes." width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/traceforge-lab/source-ledger/actions/workflows/ci.yml"><img src="https://github.com/traceforge-lab/source-ledger/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <a href="#install"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
+</p>
+
+<p align="center"><a href="#how-it-works">How it works</a> · <a href="#install">Install</a> · <a href="#example">Example</a> · <a href="#commands">Commands</a> · <a href="#ledger">Ledger</a> · <a href="#support">Support</a></p>
+<!-- traceforge:header:end -->
 
 When a report is updated it is easy to shift a citation, lose the original page, or keep a conclusion that the source now supports only in part. SourceLedger keeps, for every claim, the source file, the page, the exact excerpt, and a hash of the source. When a source changes it tells you which claims still hold word for word, which excerpts moved to another page, which were reworded (with the closest new passage), and which disappeared.
 
@@ -119,4 +130,46 @@ Scanned PDFs without a text layer cannot be matched; run OCR first.
 
 `python docs/make_charts.py` reruns the example and rebuilds the figure in `docs/`. Run `python -m unittest discover -s tests -v`. `python examples/make_sources.py` rebuilds the example PDFs. Use `claude plugin validate .` to check the marketplace metadata.
 
-MIT licensed.
+<!-- traceforge:footer:start -->
+
+## Project layout
+
+| Path | Contents |
+| --- | --- |
+| [`.claude-plugin/`](.claude-plugin) | Claude Code marketplace manifest |
+| [`.github/`](.github) | CI workflows, issue and pull request templates |
+| [`docs/`](docs) | Guides, README figures and the script that rebuilds them |
+| [`examples/`](examples) | Runnable examples and fixtures used in this README |
+| [`plugins/source-ledger/`](plugins/source-ledger) | Claude Code plugin: manifest, skills, and its README |
+| [`src/`](src) | Library and command-line source |
+| [`tests/`](tests) | Test suite |
+| [`pyproject.toml`](pyproject.toml) | Python package metadata |
+
+## Support
+
+Questions, bugs and ideas are welcome in English or Portuguese.
+
+- 🐞 [Report a bug or request a feature](https://github.com/traceforge-lab/source-ledger/issues/new/choose)
+- 🤝 [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+- 🔒 [Security policy](SECURITY.md). Report vulnerabilities privately; never in a public issue.
+
+## More from TraceForge Lab
+
+| Project | What it does |
+| --- | --- |
+| [**ProofGate**](https://github.com/traceforge-lab/proof-gate) | Stops Claude Code from claiming tests pass or a bug is fixed unless a check ran after the last edit and succeeded. |
+| [**VerifyStamp**](https://github.com/traceforge-lab/verify-stamp) | Shows which verification results still apply to the code in your Git worktree, and marks the rest stale. |
+| [**ThreadRelay**](https://github.com/traceforge-lab/threadrelay) | Recover past project decisions in Claude Code from the conversations you choose, with sources. Local-only. |
+| [**KeyboardRoutes**](https://github.com/traceforge-lab/keyboard-routes) | Replays keyboard-only routes through menus, dialogs and forms, and keeps the focus trail that reproduces each regression. |
+| [**LocaleFrame**](https://github.com/traceforge-lab/locale-frame) | Finds translated text that is clipped or overflows on screen and traces it back to its translation key. |
+
+→ [All TraceForge Lab projects](https://github.com/traceforge-lab)
+
+## License
+
+Released under the [MIT](LICENSE) license.
+
+---
+
+<p align="center"><sub>Maintained by <a href="https://github.com/traceforge-lab">TraceForge Lab</a> · SourceLedger</sub></p>
+<!-- traceforge:footer:end -->
