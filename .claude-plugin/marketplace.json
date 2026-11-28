@@ -1,0 +1,13 @@
+{
+  "name": "traceforge-source-ledger",
+  "owner": {
+    "name": "TraceForge Lab"
+  },
+  "description": "Keep each claim tied to its source file, page, and excerpt, and list the claims to review when a source changes.",
+  "plugins": [
+    {
+      "name": "source-ledger",
+      "source": "./plugins/source-ledger"
+    }
+  ]
+}

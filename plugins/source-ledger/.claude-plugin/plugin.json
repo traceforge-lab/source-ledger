@@ -1,0 +1,9 @@
+{
+  "name": "source-ledger",
+  "version": "0.1.0",
+  "description": "Keep each claim tied to its source file, page, and excerpt, and list the claims to review when a source changes.",
+  "author": {"name": "TraceForge Lab"},
+  "repository": "https://github.com/traceforge-lab/source-ledger",
+  "license": "MIT",
+  "keywords": ["citations", "evidence", "research", "pdf", "fact-checking"]
+}

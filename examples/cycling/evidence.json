@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "claims": [
+    {
+      "id": "trips-growth",
+      "claim": "Trips grew 18% (2022-2024)",
+      "report": "report.md",
+      "source": "sources/cycling-survey.pdf",
+      "page": 1,
+      "quote": "Bicycle trips in the city centre grew by 18 percent between 2022 and 2024.",
+      "source_sha256": "e62179b37896c1781fb3936d04495e9a6624cedbc9a4aa8494fcce04651774fa",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "short-commutes",
+      "claim": "New trips are mostly short commutes",
+      "report": "report.md",
+      "source": "sources/cycling-survey.pdf",
+      "page": 1,
+      "quote": "Most new trips were commutes shorter than five kilometres.",
+      "source_sha256": "e62179b37896c1781fb3936d04495e9a6624cedbc9a4aa8494fcce04651774fa",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "lanes-collisions",
+      "claim": "Collisions fell 7% after protected lanes",
+      "report": "report.md",
+      "source": "sources/cycling-survey.pdf",
+      "page": 2,
+      "quote": "Reported collisions involving cyclists fell by 7 percent after the protected lanes opened on the riverside avenue.",
+      "source_sha256": "e62179b37896c1781fb3936d04495e9a6624cedbc9a4aa8494fcce04651774fa",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "night-collisions",
+      "claim": "Night-time collisions unchanged",
+      "report": "report.md",
+      "source": "sources/cycling-survey.pdf",
+      "page": 2,
+      "quote": "Night-time collisions did not change significantly.",
+      "source_sha256": "e62179b37896c1781fb3936d04495e9a6624cedbc9a4aa8494fcce04651774fa",
+      "checked": "2026-11-28"
+    }
+  ]
+}

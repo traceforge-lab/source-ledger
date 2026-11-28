@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceforge-source-ledger"
+version = "0.1.0"
+description = "Keep each claim tied to its source file, page, and excerpt, and list the claims to review when a source changes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["pypdf>=4"]
+
+[project.urls]
+Repository = "https://github.com/traceforge-lab/source-ledger"
+
+[project.scripts]
+source-ledger = "source_ledger:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["source_ledger"]
