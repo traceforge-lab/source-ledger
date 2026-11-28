@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "examples"))
 
 from make_sources import SURVEY_2025, write_pdf  # noqa: E402
-from source_ledger import add, check, locate, main, normalize, table  # noqa: E402
+from source_ledger import add, check, locate, main, normalize, pages, table  # noqa: E402
 
 EXAMPLE = ROOT / "examples" / "cycling"
 
@@ -51,7 +51,7 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(statuses["short-commutes"], "ok")
         self.assertEqual(statuses["lanes-collisions"], "ok")
         self.assertEqual(statuses["trips-growth"], "altered")
-        claims = json.loads(self.ledger.read_text())["claims"]
+        claims = json.loads(self.ledger.read_text(encoding="utf-8"))["claims"]
         self.assertEqual(next(c for c in claims if c["id"] == "lanes-collisions")["page"], 3)
 
     def test_add_refuses_quotes_that_are_not_in_the_source(self):
@@ -63,7 +63,7 @@ class LedgerTests(unittest.TestCase):
 
     def test_orphan_claims_and_missing_sources(self):
         report = self.dir / "cycling" / "report.md"
-        report.write_text(report.read_text().replace("[ev:short-commutes]", ""))
+        report.write_text(report.read_text(encoding="utf-8").replace("[ev:short-commutes]", ""), encoding="utf-8")
         (self.dir / "cycling" / "sources" / "cycling-survey.pdf").unlink()
         statuses = check(self.ledger)["results"]
         self.assertIn({"id": "short-commutes", "report": "report.md", "status": "orphan_claim"}, statuses)
@@ -72,7 +72,7 @@ class LedgerTests(unittest.TestCase):
     def test_text_sources_and_line_break_hyphens(self):
         source = self.dir / "notes.txt"
         source.write_text("Page one.\fThe docu-\nment says “hello” — twice.", encoding="utf-8")
-        self.assertEqual(locate('The document says "hello" - twice.', source.read_text().split("\f"))["pages"], [2])
+        self.assertEqual(locate('The document says "hello" - twice.', pages(source))["pages"], [2])
         self.assertEqual(normalize("ﬁnal  Wörds"), "final wörds")
 
     def test_cli_exit_codes_and_table(self):
